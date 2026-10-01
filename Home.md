@@ -31,9 +31,3 @@ El proyecto combina:
 - Plataforma principal: Android.
 - Tipo de proyecto: prototipo jugable / vertical slice.
 - Modo de juego: multijugador online mediante salas privadas.
-
----
-
-## Objetivo de la Wiki
-
-Esta Wiki recoge la documentación inicial del proyecto. Su función es explicar la idea, el alcance, los sistemas principales y la base técnica necesaria para desarrollar Mus TINKO durante el curso.
